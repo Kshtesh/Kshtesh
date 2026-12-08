@@ -6,9 +6,9 @@ Ufa, Russia · open to remote work · Telegram: [@b1010011010](https://t.me/b101
 20+ years in IT: networks, servers, monitoring, automation. Since 2024 I build LLM-based systems end to end, from server and network to code, tests and UI.
 
 ## Projects
-*Source code is private; this page is a showcase only.*
+*Main source code is private. Public showcase with screenshots, a demo video and a code sample: **[Kshtesh/lastllm](https://github.com/Kshtesh/lastllm)**.*
 
-### LastLLM — multi-provider AI agent
+### [LastLLM](https://github.com/Kshtesh/lastllm) — multi-provider AI agent
 - Own agent on Node.js/Bun: web chat, Telegram bot, terminal and file tools, web search.
 - Providers: NVIDIA NIM, Cloudflare Workers AI, Groq, OpenRouter, Google Gemini, DeepSeek; routing and automatic fallback within provider limits.
 - Model scout: catalog monitoring, live probes, a rating built only from measurements (errors, speed, time to first token), auto-apply with rollback.
