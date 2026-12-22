@@ -3,7 +3,7 @@
 Automation & LLM-agent engineer · Python, Node.js · Linux, networks
 Ufa, Russia · open to remote work · Telegram: [@b1010011010](https://t.me/b1010011010)
 
-20+ years in IT: networks, servers, monitoring, automation. Since 2024 I build LLM-based systems end to end, from server and network to code, tests and UI.
+25+ years in IT: networks, servers, monitoring, automation. Since 2024 I build LLM-based systems end to end, from server and network to code, tests and UI.
 
 ## Projects
 *Main source code is private. Public showcase with screenshots, a demo video and a code sample: **[Kshtesh/lastllm](https://github.com/Kshtesh/lastllm)**.*
@@ -13,8 +13,8 @@ Ufa, Russia · open to remote work · Telegram: [@b1010011010](https://t.me/b101
 - Providers: NVIDIA NIM, Cloudflare Workers AI, Groq, OpenRouter, Google Gemini, DeepSeek; routing and automatic fallback within provider limits.
 - Model scout: catalog monitoring, live probes, a rating built only from measurements (errors, speed, time to first token), auto-apply with rollback.
 - Voice input (Whisper), image understanding, PDF/DOCX/XLSX reading, long-term memory on SQLite, token and cost tracking.
-- Email and calendar "secretary" agent.
-- Built through pull requests and automated tests: 450+ PRs, 1400+ tests.
+- Email and calendar "secretary" agent, live voice (Gemini Live), health alerts for its own services.
+- Built through pull requests and automated tests: 800+ PRs, 2,100+ commits, 3,200+ tests.
 
 ### Subscription network service
 - FastAPI + PostgreSQL: landing page, user cabinet, orders; automatic payment confirmation and account provisioning.
